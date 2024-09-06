@@ -1,0 +1,1 @@
+Many thanks to [Alex Phillips](https://github.com/samanthacsik?tab=following) who, while helping me think through some curriculum development ideas for EDS 296, introduced me to the concept of a [personal branding guide](https://docs.google.com/document/d/1mJTS_ky_RY5JGFDoAGA004z01gMw2-Lu0w_ONtvl2DE/edit?usp=sharing). 
