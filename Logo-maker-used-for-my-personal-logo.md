@@ -1,1 +1,0 @@
-Adobe Express Free Logo Maker: https://new.express.adobe.com/ 
