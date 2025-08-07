@@ -1,0 +1,1 @@
+Most thumbnail images are modified to fit using this [Google Slide deck](https://docs.google.com/presentation/d/1ENcQrMsq2sUBM7Ahs7VexoS1FDeXIjGhxIQ-bSomoRg/edit?slide=id.p#slide=id.p)
